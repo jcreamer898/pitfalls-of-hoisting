@@ -1,0 +1,5 @@
+{
+  "name": "npm-hoisting",
+  "private": "true",
+  "workspaces": ["packages/*"]
+}
