@@ -1,0 +1,5 @@
+{
+  "name": "npm-linked",
+  "private": "true",
+  "workspaces": ["packages/*"]
+}
